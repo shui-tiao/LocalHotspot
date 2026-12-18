@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 外圈光环 -->
+    <path
+        android:pathData="M54,22 A32,32 0 1,1 53.99,22 Z"
+        android:strokeColor="#332DD4BF"
+        android:strokeWidth="1.2"
+        android:fillColor="#00000000" />
+    <!-- Wi-Fi 弧线：圆心 (54,69)，半径 29 / 19 / 10，角度 225°→315° -->
+    <path
+        android:pathData="M33.49,48.49 A29,29 0 0,1 74.51,48.49"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="5.5"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M40.57,55.57 A19,19 0 0,1 67.43,55.57"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="5.5"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M46.93,61.93 A10,10 0 0,1 61.07,61.93"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="5.5"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+    <!-- 中心点 -->
+    <path
+        android:pathData="M54,69 m-4.2,0 a4.2,4.2 0 1,0 8.4,0 a4.2,4.2 0 1,0 -8.4,0"
+        android:fillColor="#5EEAD4" />
+</vector>

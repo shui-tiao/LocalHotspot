@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">局域网热点</string>
+    <string name="status_idle_title">热点未开启</string>
+    <string name="status_idle_sub">创建一个没有互联网出口的局域网 Wi-Fi</string>
+    <string name="status_starting_title">正在创建热点…</string>
+    <string name="status_starting_sub">系统正在分配无线信道与连接密钥</string>
+    <string name="status_running_title">热点已开启</string>
+    <string name="status_running_sub">仅本机局域网互通 · 没有广域网出口</string>
+    <string name="action_start">开启局域网热点</string>
+    <string name="action_stop">关闭热点</string>
+    <string name="action_starting">正在准备…</string>
+    <string name="action_retry">重新开启</string>
+    <string name="shizuku_ready_short">已就绪</string>
+    <string name="shizuku_grant">授权</string>
+    <string name="band_label">频段</string>
+    <string name="band_auto">自动</string>
+    <string name="band_5g">5GHz</string>
+    <string name="band_hint_old_system">指定频段需要 Android 13 及以上系统，当前由系统自动分配</string>
+    <string name="band_hint_unlock">首次使用 5GHz 需通过 Shizuku 完成一次性配置并重启应用</string>
+    <string name="band_hint_5g">5GHz 干扰更少、速率更高；覆盖范围略小于 2.4GHz</string>
+    <string name="custom_label">网络名称与密码</string>
+    <string name="custom_sub">可选，留空则由系统自动生成随机名称与密码</string>
+    <string name="custom_ssid_hint">网络名称，如 My_Local_Net</string>
+    <string name="custom_pass_hint">密码，至少 8 位</string>
+    <string name="custom_show">显示</string>
+    <string name="custom_hide">隐藏</string>
+    <string name="custom_hint_unlock">自定义名称与密码需要一次性放开隐藏 API，点开启后会提示重启应用一次</string>
+    <string name="custom_hint_old_system">自定义名称与密码需要 Android 13 及以上系统</string>
+</resources>
